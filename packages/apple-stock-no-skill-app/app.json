@@ -1,0 +1,14 @@
+{
+  "id": "apple-stock-no-skill",
+  "name": "Apple Stock no-skill",
+  "nameSlug": "apple-stock-no-skill",
+  "version": "1.0.0",
+  "description": "Fetch the current price of Apple stock (AAPL) when you ask for it.",
+  "author": {
+    "name": "Gemini CLI",
+    "homepage": "https://github.com/google/gemini-cli",
+    "support": "https://github.com/google/gemini-cli/issues"
+  },
+  "classFile": "AppleStockNoSkillApp.ts",
+  "requiredApiVersion": "^1.42.0"
+}

@@ -1,0 +1,13 @@
+{
+    "id": "apple-stock-price-with-skill",
+    "name": "Apple Stock Price with-skill",
+    "nameSlug": "apple-stock-price-with-skill",
+    "version": "1.0.0",
+    "description": "An app that shows the current price of Apple stock.",
+    "requiredApiVersion": "^1.19.0",
+    "author": {
+        "name": "Gemini CLI",
+        "support": "https://github.com/google/gemini-cli"
+    },
+    "classFile": "AppleStockPriceWithSkillApp.ts"
+}

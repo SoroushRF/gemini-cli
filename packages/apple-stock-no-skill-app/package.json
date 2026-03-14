@@ -1,0 +1,15 @@
+{
+  "name": "apple-stock-no-skill",
+  "version": "1.0.0",
+  "description": "Rocket.Chat app to fetch AAPL stock price (no-skill)",
+  "main": "AppleStockNoSkillApp.ts",
+  "scripts": {
+    "build": "rc-apps compile",
+    "deploy": "rc-apps deploy"
+  },
+  "devDependencies": {
+    "@rocket.chat/apps-engine": "^1.42.0",
+    "typescript": "^5.0.0",
+    "tslib": "^2.6.0"
+  }
+}
